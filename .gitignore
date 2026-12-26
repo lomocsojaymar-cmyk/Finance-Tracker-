@@ -1,0 +1,9 @@
+private/
+out/
+sdk/
+*.apk
+*.idsig
+*.zip
+*.p12
+*.jks
+node_modules/
